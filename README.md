@@ -48,5 +48,5 @@ Building full-stack web applications, modular UI architectures, and embedded sys
 ### Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/ali-baha-yorgancioglu)
-[![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=flat-square)]([https://alibahayorgancioglu.com](https://bahabie.github.io/alibahayorgancioglu.com/))
+[![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=flat-square)]([https://bahabie.github.io/alibahayorgancioglu.com/](https://bahabie.github.io/alibahayorgancioglu.com/))
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:EPOSTA_ADRESIN@EXAMPLE.COM)
